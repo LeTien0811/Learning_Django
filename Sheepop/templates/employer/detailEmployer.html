@@ -1,0 +1,15 @@
+{% extends "layout/master.html" %} 
+{% block title%} 
+    Detail Employer 
+{% endblock%} 
+
+{% block content %}
+    <h1>Detail Employer</h1>
+    <h2>
+        Firt Name: {{myEmployer.firt_name}} | Last Name: {{myEmployer.last_name}}
+    </h2>
+    <p>Phone: {{myEmployer.phone}}</p>
+    <p>Email: {{myEmployer.email}}</p>
+    <p>Employer since: {{myEmployer.joined_date}}</p>
+    <a href="/employer">back to list</a>
+{% endblock %}

@@ -1,0 +1,54 @@
+{% extends "layout/master.html" %}
+
+{% block title%}
+    Trang Chu 
+{% endblock %}
+
+{% block content %}
+
+ 
+      <h2 class="text-2xl font-semibold mb-6">Sản phẩm nổi bật</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <!-- Sản phẩm -->
+        <div class="bg-white rounded-lg shadow p-4 hover:shadow-lg transition">
+          <img
+            src="https://source.unsplash.com/300x300/?clothes,1"
+            class="w-full h-48 object-cover rounded"
+            alt="sp1"
+          />
+          <h3 class="mt-2 text-lg font-medium">Áo Thun Nam</h3>
+          <p class="text-red-500 font-semibold">250,000đ</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-4 hover:shadow-lg transition">
+          <img
+            src="https://source.unsplash.com/300x300/?shoes,2"
+            class="w-full h-48 object-cover rounded"
+            alt="sp2"
+          />
+          <h3 class="mt-2 text-lg font-medium">Giày Sneaker</h3>
+          <p class="text-red-500 font-semibold">1,200,000đ</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-4 hover:shadow-lg transition">
+          <img
+            src="https://source.unsplash.com/300x300/?hat,3"
+            class="w-full h-48 object-cover rounded"
+            alt="sp3"
+          />
+          <h3 class="mt-2 text-lg font-medium">Nón Thời Trang</h3>
+          <p class="text-red-500 font-semibold">150,000đ</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-4 hover:shadow-lg transition">
+          <img
+            src="https://source.unsplash.com/300x300/?pants,4"
+            class="w-full h-48 object-cover rounded"
+            alt="sp4"
+          />
+          <h3 class="mt-2 text-lg font-medium">Quần Jeans</h3>
+          <p class="text-red-500 font-semibold">450,000đ</p>
+        </div>
+      </div>
+      
+{% endblock %}

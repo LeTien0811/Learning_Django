@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title%} {% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50">
+    {% include "includes/nav.html" %}
+
+    <!-- Carousel -->
+    {% include "includes/carousel.html" %}
+
+    <!-- Bộ lọc -->
+    {% include "includes/filter.html" %}
+    
+    <div class="max-w-7xl mx-auto px-4 mt-10">
+    {% block content %}
+    {% endblock %}
+    </div>
+    <!-- Footer -->
+    <footer class="mt-16 bg-white shadow-inner py-6 text-center text-gray-600">
+      © 2025 Cửa Hàng Online. All rights reserved.
+    </footer>
+  </body>
+</html>

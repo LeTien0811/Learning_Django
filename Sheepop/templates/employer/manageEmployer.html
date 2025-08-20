@@ -1,0 +1,14 @@
+{% extends "layout/master.html" %} 
+{% block title%} 
+    Manager Employer 
+{% endblock%} 
+
+{% block content %}
+    <h1>Employer</h1>
+
+    <ul>
+        {% for x in myEmployer %}
+        <li><a href="detailEmployer/{{x.employer_id}}">{{ x.firt_name}} {{x.last_name}}</a></li>
+        {% endfor %}
+    </ul>
+{% endblock %}
